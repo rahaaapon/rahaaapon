@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Rahat Islam Apon | Brand Identity & Logo Designer</title>
+  <meta name="description" content="Learn about Rahat Islam Apon's design philosophy, background, and approach to brand identity.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&display=swap">
+  <style>
+    .font-geist { font-family: 'Geist', sans-serif !important; }
+    nav:has(a:hover) a:not(:hover), footer .grid:has(a:hover) a:not(:hover) { filter: blur(2px); opacity: 0.5; }
+    nav a, footer a { transition: filter 0.4s ease, opacity 0.4s ease !important; }
+    a, button, .interactive, input, textarea { cursor: none !important; }
+    #page-loader { position: fixed; inset: 0; z-index: 99999; background: #050505; pointer-events: none; transition: opacity 0.9s ease; }
+    #page-loader.loaded { opacity: 0; }
+    #bottom-fade { position: fixed; bottom: 0; left: 0; right: 0; height: 10rem; background: linear-gradient(to top, #050505 0%, transparent 100%); pointer-events: none; z-index: 40; }
+    #mobile-menu { position: fixed; inset: 0; z-index: 9998; background: rgba(5,5,5,0.97); backdrop-filter: blur(24px); transform: translateX(100%); transition: transform 0.45s cubic-bezier(0.76,0,0.24,1); display: flex; flex-direction: column; padding: 2rem 2rem 3rem; }
+    #mobile-menu.open { transform: translateX(0); }
+    .hamburger-line { display: block; width: 22px; height: 1.5px; background: white; transition: all 0.3s ease; transform-origin: center; }
+    #hamburger-btn.open .hamburger-line:nth-child(1) { transform: translateY(5px) rotate(45deg); }
+    #hamburger-btn.open .hamburger-line:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    #hamburger-btn.open .hamburger-line:nth-child(3) { transform: translateY(-5px) rotate(-45deg); }
+  </style>
+</head>
+<body class="bg-[#050505] text-white antialiased selection:bg-white selection:text-black" style="font-family: Inter, ui-sans-serif, system-ui, sans-serif; cursor:none;">
+  <div id="cursor" class="fixed left-0 top-0 z-[9999] hidden md:flex h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white pointer-events-none" style="mix-blend-mode: difference;"></div>
+  <div id="page-loader"></div>
+  <div id="bottom-fade"></div>
+  <div id="ambientGlow" class="fixed inset-0 pointer-events-none" style="background: radial-gradient(circle at 30% 22%, rgba(255,255,255,0.10), transparent 28%), linear-gradient(to bottom, rgba(0,0,0,0.15), rgba(0,0,0,0.28)); mix-blend-mode:screen;"></div>
+
+  <div id="mobile-menu">
+    <div class="flex items-center justify-between mb-12">
+      <a href="index.html" class="flex items-center gap-3"><img src="assets/favicon.png" alt="Favicon" class="h-7 w-7 rounded-md object-contain"><span class="text-sm tracking-[0.22em] text-white/95 uppercase font-geist">Rahat Islam Apon</span></a>
+      <button id="mobile-close-btn" class="flex h-9 w-9 items-center justify-center rounded-md border border-white/10"><iconify-icon icon="solar:close-linear" width="20" height="20" style="color:white;"></iconify-icon></button>
+    </div>
+    <nav class="flex flex-col gap-1 flex-1">
+      <a href="services.html" class="py-4 border-b border-white/8 text-2xl font-light text-white/70 hover:text-white transition font-geist tracking-tight">Services</a>
+      <a href="casestudies.html" class="py-4 border-b border-white/8 text-2xl font-light text-white/70 hover:text-white transition font-geist tracking-tight">Case Studies</a>
+      <a href="about.html" class="py-4 border-b border-white/8 text-2xl font-light text-white transition font-geist tracking-tight">About</a>
+      <a href="contact.html" class="py-4 border-b border-white/8 text-2xl font-light text-white/70 hover:text-white transition font-geist tracking-tight">Contact</a>
+    </nav>
+    <div class="mt-auto pt-8"><a href="contact.html" class="interactive inline-flex w-full items-center justify-center rounded-md border border-white/15 px-6 py-4 text-sm uppercase tracking-[0.18em] text-white transition hover:bg-white hover:text-black font-geist">Start Project</a></div>
+  </div>
+
+  <header class="sticky top-0 z-50 border-b border-white/0" style="background: rgba(5,5,5,0.55); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); box-shadow: 0 1px 0 rgba(255,255,255,0.06), inset 0 0 40px rgba(255,255,255,0.015);">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 md:px-8">
+      <a href="index.html" class="interactive flex items-center gap-3"><img src="assets/favicon.png" alt="Favicon" class="h-7 w-7 rounded-md object-contain"><span class="text-sm tracking-[0.22em] text-white/95 uppercase font-geist">Rahat Islam Apon</span></a>
+      <nav class="hidden items-center gap-1 md:flex" style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 4px;">
+        <a href="index.html" class="interactive text-sm text-white/60 transition hover:text-white font-geist px-4 py-1.5 rounded-lg hover:bg-white/5">Home</a>
+        <a href="services.html" class="interactive text-sm text-white/60 transition hover:text-white font-geist px-4 py-1.5 rounded-lg hover:bg-white/5">Services</a>
+        <a href="casestudies.html" class="interactive text-sm text-white/60 transition hover:text-white font-geist px-4 py-1.5 rounded-lg hover:bg-white/5">Case Studies</a>
+        <a href="about.html" class="interactive text-sm text-white font-geist px-4 py-1.5 rounded-lg transition" style="background: rgba(255,255,255,0.08);">About</a>
+        <a href="contact.html" class="interactive text-sm text-white/60 transition hover:text-white font-geist px-4 py-1.5 rounded-lg hover:bg-white/5">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="contact.html" class="interactive hidden md:inline-flex items-center justify-center rounded-md border border-white/15 px-4 py-2 text-xs uppercase tracking-[0.18em] text-white transition hover:bg-white hover:text-black font-geist" style="background-image: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015));">Start Project</a>
+        <button id="hamburger-btn" class="md:hidden flex flex-col gap-[5px] p-2"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="border-b border-white/0 py-20 md:py-28">
+      <div class="mx-auto max-w-7xl px-5 md:px-8">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+          <div class="overflow-hidden rounded-2xl border border-white/10">
+            <img src="assets/rahat.png" alt="Rahat Islam Apon" class="h-full min-h-[32rem] w-full object-cover grayscale">
+          </div>
+          <div>
+            <p class="reveal text-xs uppercase tracking-[0.24em] text-white/45 font-geist">About</p>
+            <h1 class="reveal mt-4 text-4xl text-white sm:text-5xl md:text-6xl font-geist font-light tracking-tighter" style="font-family: 'Iowan Old Style', 'Palatino Linotype', serif;">A calm, strategic approach<br>to identity design.</h1>
+            <p class="reveal mt-6 text-base leading-8 text-white/65 font-geist">I work with founders, studios, and premium brands to create identities that feel precise rather than performative. The process combines strategic positioning, visual restraint, and a strong belief that the best marks are both memorable and inevitable.</p>
+            <p class="reveal mt-5 text-base leading-8 text-white/65 font-geist">My philosophy is simple: remove noise, sharpen meaning, and design systems that remain elegant under real-world use.</p>
+            <div class="reveal mt-10">
+              <a href="contact.html" class="interactive inline-flex items-center gap-3 rounded-md border border-[#cfd1ff]/40 px-6 py-4 text-sm text-black font-geist" style="background: linear-gradient(180deg, #edf0ff 0%, #dfe3ff 100%); box-shadow: 0 0 30px rgba(201,208,255,.22), inset 0 1px 0 rgba(255,255,255,.9);">Start a Project <iconify-icon icon="solar:arrow-right-linear" width="18" style="color:black;"></iconify-icon></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="border-b border-white/0 py-20">
+      <div class="mx-auto max-w-7xl px-5 md:px-8">
+        <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+          <div class="reveal text-center"><p class="text-5xl font-light text-white font-geist tracking-tighter">50+</p><p class="mt-2 text-xs uppercase tracking-[0.18em] text-white/42 font-geist">Projects Completed</p></div>
+          <div class="reveal text-center"><p class="text-5xl font-light text-white font-geist tracking-tighter">5+</p><p class="mt-2 text-xs uppercase tracking-[0.18em] text-white/42 font-geist">Years Experience</p></div>
+          <div class="reveal text-center"><p class="text-5xl font-light text-white font-geist tracking-tighter">20+</p><p class="mt-2 text-xs uppercase tracking-[0.18em] text-white/42 font-geist">Clients Worldwide</p></div>
+          <div class="reveal text-center"><p class="text-5xl font-light text-white font-geist tracking-tighter">4.9</p><p class="mt-2 text-xs uppercase tracking-[0.18em] text-white/42 font-geist">Average Rating</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Tools -->
+    <section class="py-20 md:py-28">
+      <div class="mx-auto max-w-7xl px-5 md:px-8">
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-4">
+          <div class="reveal rounded-2xl border border-white/10 p-6 shimmer-surface" style="background-image: linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,.01));">
+            <p class="text-xs uppercase tracking-[0.22em] text-white/42 font-geist">Core Skills</p>
+            <ul class="mt-4 space-y-3 text-sm text-white/70 font-geist">
+              <li>Brand Strategy</li><li>Logo Systems</li><li>Art Direction</li><li>Typography</li>
+            </ul>
+          </div>
+          <div class="reveal rounded-2xl border border-white/10 p-6 shimmer-surface" style="background-image: linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,.01));">
+            <p class="text-xs uppercase tracking-[0.22em] text-white/42 font-geist">Tools</p>
+            <ul class="mt-4 space-y-3 text-sm text-white/70 font-geist">
+              <li>Figma</li><li>Illustrator</li><li>InDesign</li><li>After Effects</li>
+            </ul>
+          </div>
+          <div class="reveal rounded-2xl border border-white/10 p-6 shimmer-surface" style="background-image: linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,.01));">
+            <p class="text-xs uppercase tracking-[0.22em] text-white/42 font-geist">Specialisms</p>
+            <ul class="mt-4 space-y-3 text-sm text-white/70 font-geist">
+              <li>Startup Brands</li><li>Luxury Identity</li><li>Rebrands</li><li>Visual Direction</li>
+            </ul>
+          </div>
+          <div class="reveal rounded-2xl border border-white/10 p-6 shimmer-surface" style="background-image: linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,.01));">
+            <p class="text-xs uppercase tracking-[0.22em] text-white/42 font-geist">Delivery</p>
+            <ul class="mt-4 space-y-3 text-sm text-white/70 font-geist">
+              <li>All source files</li><li>Brand guidelines</li><li>Figma handoff</li><li>Print-ready assets</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/8 bg-[#030303]">
+    <div class="mx-auto max-w-7xl px-5 py-16 md:px-8">
+      <div class="grid grid-cols-1 gap-12 md:grid-cols-[1.8fr_1fr_1fr_1fr]">
+        <div><a href="index.html" class="inline-flex items-center gap-3"><img src="assets/favicon.png" alt="Logo" class="h-7 w-7 rounded-md object-contain"><span class="text-sm uppercase tracking-[0.22em] text-white/90 font-geist">Rahat Islam Apon</span></a><p class="mt-5 max-w-xs text-sm leading-7 text-white/45 font-geist">Brand identity and logo design for ambitious companies seeking clarity, distinction, and staying power.</p><div class="mt-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2"><span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span><span class="text-xs text-white/60 font-geist">Available for projects</span></div>
+          <style>.social-icon-btn{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);background:rgba(255,255,255,0.03);color:rgba(255,255,255,0.42);transition:border-color .3s,background .3s,color .3s,transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s;}.social-icon-btn:hover{border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.07);color:#fff;transform:translateY(-3px);box-shadow:0 8px 20px rgba(0,0,0,.3);}.social-icon-btn svg{width:15px;height:15px;fill:currentColor;}</style>
+          <div class="mt-4 flex gap-3">
+            <a href="#" class="social-icon-btn" aria-label="Behance"><svg viewBox="0 0 24 24"><path d="M6.938 4.503c.702 0 1.34.06 1.92.188.577.13 1.07.33 1.485.595.41.27.733.624.96 1.055.228.432.34.958.34 1.57 0 .673-.152 1.235-.457 1.68-.304.443-.74.81-1.31 1.1.79.23 1.38.637 1.77 1.218.39.58.58 1.285.58 2.115 0 .67-.13 1.253-.4 1.76a3.47 3.47 0 0 1-1.07 1.25c-.45.33-.975.57-1.57.72-.594.148-1.215.22-1.862.22H0V4.503h6.938zm-.34 5.98c.508 0 .926-.124 1.252-.373.326-.248.49-.638.49-1.17 0-.297-.055-.543-.163-.74a1.24 1.24 0 0 0-.44-.47 1.87 1.87 0 0 0-.634-.247 3.65 3.65 0 0 0-.757-.074H2.57v3.075h4.028zm.16 6.28c.285 0 .555-.03.81-.09.255-.06.477-.155.667-.284.19-.13.34-.308.45-.535.11-.225.164-.508.164-.847 0-.673-.185-1.155-.555-1.447-.37-.29-.86-.437-1.47-.437H2.57v3.64h4.188zm9.663-9.48c.984 0 1.873.19 2.666.566.793.376 1.468.887 2.024 1.532.556.646.976 1.4 1.262 2.265.283.86.425 1.78.425 2.76 0 .264-.015.53-.047.795H14.47c.05.81.33 1.424.842 1.837.512.413 1.128.62 1.848.62.5 0 .964-.116 1.393-.348.43-.233.727-.52.893-.865h3.064c-.456 1.274-1.17 2.207-2.14 2.8-.97.59-2.12.886-3.45.886-1 0-1.9-.158-2.7-.475-.8-.318-1.487-.766-2.055-1.343a6.13 6.13 0 0 1-1.322-2.075 7.23 7.23 0 0 1-.47-2.672c0-.975.16-1.872.48-2.69a6.14 6.14 0 0 1 1.364-2.085c.587-.577 1.284-1.025 2.087-1.343.8-.318 1.686-.477 2.655-.477zm-.06 2.52c-.643 0-1.207.19-1.69.57-.482.38-.787.96-.916 1.74h5.13c-.076-.69-.323-1.25-.74-1.68-.42-.43-.993-.63-1.784-.63zM14.812 4.5h6.875V6h-6.875V4.5z"/></svg></a>
+            <a href="#" class="social-icon-btn" aria-label="Dribbble"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c5.523 0 10-4.48 10-10S17.523 2 12 2zm6.605 4.61a8.502 8.502 0 0 1 1.93 5.314c-.281-.054-3.101-.629-5.943-.271-.065-.141-.12-.293-.184-.445a25.424 25.424 0 0 0-.564-1.236c3.145-1.28 4.577-3.124 4.761-3.362zM12 3.475c2.17 0 4.154.814 5.662 2.148-.152.216-1.443 1.941-4.48 3.08-1.399-2.57-2.95-4.675-3.189-5A8.686 8.686 0 0 1 12 3.475zm-3.633.803a53.9 53.9 0 0 1 3.167 4.935c-3.992 1.063-7.517 1.04-7.896 1.04a8.581 8.581 0 0 1 4.729-5.975zM3.453 12.01v-.26c.37.01 4.512.065 8.775-1.215.25.477.477.965.694 1.453-.109.033-.228.065-.336.098-4.404 1.42-6.747 5.303-6.942 5.629a8.522 8.522 0 0 1-2.19-5.705zM12 20.547a8.482 8.482 0 0 1-5.239-1.8c.152-.315 1.888-3.656 6.703-5.337.022-.01.033-.01.054-.022a35.32 35.32 0 0 1 1.823 6.475 8.4 8.4 0 0 1-3.341.684zm4.761-1.465c-.086-.52-.542-3.015-1.659-6.084 2.679-.423 5.022.271 5.314.369a8.468 8.468 0 0 1-3.655 5.715z"/></svg></a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
+            <a href="#" class="social-icon-btn" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          </div></div>
+        <div><p class="text-[10px] uppercase tracking-[0.22em] text-white/35 font-geist mb-5">Navigation</p><div class="grid space-y-3 text-sm text-white/55"><a href="index.html" class="interactive hover:text-white transition font-geist">Home</a><a href="casestudies.html" class="interactive hover:text-white transition font-geist">Case Studies</a><a href="services.html" class="interactive hover:text-white transition font-geist">Services</a><a href="about.html" class="interactive hover:text-white transition font-geist text-white">About</a><a href="contact.html" class="interactive hover:text-white transition font-geist">Contact</a></div></div>
+        <div><p class="text-[10px] uppercase tracking-[0.22em] text-white/35 font-geist mb-5">Services</p><div class="grid space-y-3 text-sm text-white/55"><a href="services.html" class="interactive hover:text-white transition font-geist">Logo Design</a><a href="services.html" class="interactive hover:text-white transition font-geist">Brand Identity</a><a href="services.html" class="interactive hover:text-white transition font-geist">Brand Guidelines</a><a href="services.html" class="interactive hover:text-white transition font-geist">Visual Systems</a></div></div>
+        <div><p class="text-[10px] uppercase tracking-[0.22em] text-white/35 font-geist mb-5">Legal</p><div class="grid space-y-3 text-sm text-white/55"><a href="terms.html" class="interactive hover:text-white transition font-geist">Terms & Conditions</a><a href="privacy.html" class="interactive hover:text-white transition font-geist">Privacy Policy</a></div></div>
+      </div>
+    </div>
+    <div class="border-t border-white/6"><div class="mx-auto max-w-7xl px-5 py-5 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-3"><p class="text-xs text-white/28 font-geist tracking-wider">© 2026 Rahat Islam Apon. All rights reserved.</p><p class="text-xs text-white/20 font-geist tracking-wider">Brand Identity & Logo Design</p></div></div>
+  </footer>
+
+  <script>
+    window.addEventListener('load', () => { setTimeout(() => { document.getElementById('page-loader').classList.add('loaded'); }, 120); });
+    const hamburgerBtn = document.getElementById('hamburger-btn'); const mobileCloseBtn = document.getElementById('mobile-close-btn'); const mobileMenu = document.getElementById('mobile-menu');
+    hamburgerBtn.addEventListener('click', () => { mobileMenu.classList.add('open'); hamburgerBtn.classList.add('open'); document.body.style.overflow = 'hidden'; });
+    mobileCloseBtn.addEventListener('click', () => { mobileMenu.classList.remove('open'); hamburgerBtn.classList.remove('open'); document.body.style.overflow = ''; });
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mobileMenu.classList.remove('open'); hamburgerBtn.classList.remove('open'); document.body.style.overflow = ''; }));
+    const lenis = new Lenis(); lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add((t) => { lenis.raf(t * 1000); }); gsap.ticker.lagSmoothing(0); gsap.registerPlugin(ScrollTrigger);
+    document.querySelectorAll('.reveal').forEach((el, i) => { gsap.fromTo(el, { y: 24, opacity: 0, filter: 'blur(8px)' }, { y: 0, opacity: 1, filter: 'blur(0px)', duration: 0.9, delay: Math.min(i * 0.02, 0.18), ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 88%' } }); });
+    document.querySelectorAll('.shimmer-surface').forEach((card) => { const shimmer = document.createElement('div'); shimmer.setAttribute('aria-hidden', 'true'); shimmer.style.cssText = 'position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(115deg,transparent 0%,transparent 35%,rgba(255,255,255,.08) 50%,transparent 65%,transparent 100%);transform:translateX(-140%);mix-blend-mode:screen;'; if (getComputedStyle(card).position === 'static') card.style.position = 'relative'; card.style.overflow = 'hidden'; card.appendChild(shimmer); gsap.to(shimmer, { xPercent: 220, duration: 2.4, ease: 'power2.inOut', repeat: -1, repeatDelay: 3.2 }); });
+    const cursor = document.getElementById('cursor'); let mouseX = 0, mouseY = 0, cursorX = 0, cursorY = 0;
+    window.addEventListener('mousemove', (e) => { mouseX = e.clientX; mouseY = e.clientY; cursor.classList.remove('hidden'); cursor.style.opacity = '1'; });
+    document.addEventListener('mouseleave', () => { cursor.style.opacity = '0'; });
+    gsap.ticker.add(() => { cursorX += (mouseX - cursorX) * 0.35; cursorY += (mouseY - cursorY) * 0.35; cursor.style.transform = `translate(${cursorX}px,${cursorY}px) translate(-50%,-50%)`; });
+  </script>
+</body>
+</html>
